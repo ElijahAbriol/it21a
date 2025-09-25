@@ -17,7 +17,7 @@ useAbility(){
 
     const mage = new Mage ("Suling", 80, 8, 50);
     mage.useAbility();
-    
+
 }
     }
 }
